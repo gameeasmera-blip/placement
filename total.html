@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="om">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WU Placement System</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+    <div class="logo-container">
+        <img src="C:\Users\HP\Desktop\wollega\image\wollegauniversity-logo.webp" alt="WOU Logo" class="wou-logo">
+        <span class="logo-text">WU-Placement</span>
+    </div>
+        <ul class="nav-links">
+        
+            <li><a href="C:\Users\HP\Desktop\wollega\student\student.html" onclick="showSection('student')">Student Board</a></li>
+            <li><a href="C:\Users\HP\Desktop\wollega\dean\dean.html" onclick="showSection('Admin')">Admin</a></li>
+            <li><a href="C:\Users\HP\Desktop\wollega\dept head\dept.html" onclick="showSection('Departement')">Contact</a></li>
+           
+        </ul>
+    </nav>
+
+    <div class="container">
+        <section id="home" class="content-section active">
+            <h1>Welcome!</h1>
+           <p> <strong> Department Placement System for Wollega University Students.</strong></p>
+        </section>
+
+        <section id="student" class="content-section">
+            <h2>Student Dashboard</h2>
+            <div class="card">
+                <input type="text" id="stdName" placeholder="Full Name">
+                <input type="number" step="0.01" id="stdGPA" placeholder="Enter CGPA">
+                <select id="stdChoice">
+                    <option>Select Department</option>
+                </select>
+                <button class="btn-primary" onclick="studentSubmit()">Apply Now</button>
+            </div>
+        </section>
+
+        <section id="admin" class="content-section">
+            <h2>Dean Dashboard</h2>
+            <div class="card admin-card">
+                <input type="text" id="deptName" placeholder="Department Name">
+                <input type="number" id="deptCap" placeholder="Set Capacity">
+                <button class="btn-admin" onclick="addDepartment()">Add/Update Department</button>
+            </div>
+            <div id="results"></div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+   
+
+<footer class="footer-container">
+    <div class="footer-section">
+        <h3>Wollega University</h3>
+        <p>Education for Sustainable Development! Knowledge, Research, and Community Service.</p>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-telegram-p"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+    </div>
+
+    <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+            <li><a href="C:\Users\HP\Desktop\wollega\student\student.html">Student</a></li>
+            <li><a href="C:\Users\HP\Desktop\wollega\dean\dean.html">Admin</a></li>
+            <li><a href="C:\Users\HP\Desktop\wollega\dept head\dept.html">Contact</a></li>
+            
+        </ul>
+    </div>
+
+    <div class="footer-section">
+        <h3>Contact Info</h3>
+        <ul class="contact-info">
+            <li><i class="fas fa-map-marker-alt"></i> Nekemte, Ethiopia</li>
+            <li><i class="fas fa-phone"></i> +251 57 661 7981</li>
+            <li><i class="fas fa-envelope"></i> info@wu.edu.et</li>
+        </ul>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Wollega University | Developed by me</p>
+    </div>
+</footer>
+</body>
+</html>
